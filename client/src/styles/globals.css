@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply bg-bg text-ink font-sans antialiased;
+  }
+  body {
+    @apply bg-bg;
+  }
+  ::selection {
+    @apply bg-pink/30 text-ink;
+  }
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #323238 transparent;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-md bg-pink px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-pink-soft disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-md border border-border bg-surface px-4 py-2 text-sm font-medium text-ink transition-colors hover:border-border-strong hover:bg-surface-2 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-md px-3 py-1.5 text-sm font-medium text-ink-soft transition-colors hover:bg-surface hover:text-ink;
+  }
+  .input-field {
+    @apply w-full rounded-md border border-border bg-surface px-3 py-2 text-sm text-ink placeholder:text-ink-faint focus:border-pink focus:outline-none focus:ring-1 focus:ring-pink;
+  }
+  .card {
+    @apply rounded-lg border border-border bg-surface p-5;
+  }
+  .badge {
+    @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium;
+  }
+}
